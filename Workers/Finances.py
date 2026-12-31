@@ -31,7 +31,7 @@ def sap_smart_finances(problem):
         ],
         options={
             "temperature": 0.2,
-           #"num_predict": 500
+            "num_predict": 500
         }
     )
 

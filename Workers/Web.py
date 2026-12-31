@@ -9,8 +9,8 @@ load_dotenv()
 
 MODEL = 'qwen3.5:9b'
 
-#conectin the subagent to a serching machine of AI's
-# PAIS of Tavily are here: https://docs.tavily.com/documentation
+#Conecting the subagent to a searching machine of AI's
+#I used API key of Tavily, which is stored in my load_dotenv() link here: https://docs.tavily.com/documentation
 API_key = (
     os.getenv("TAVILY_API_KEY")
 )

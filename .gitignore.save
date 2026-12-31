@@ -1,0 +1,81 @@
+
+
+
+XXpython Main.py
+Hello! How can I help you today?
+Ollama is running smothly and keys are sucessfully loaded
+SAPIENS AI:  SAP S/4HANA Intelligent Support Agent
+---------------------------------------------------
+
+Describe your SAP issue: Quiero pagar a mis empleados, tengo problemas con batchpayments
+^CTraceback (most recent call last):
+  File "/home/ZP_Ubuntu/workspace/AI-agent/Main.py", line 167, in <module>
+    answer = orchestrator(data)
+  File "/home/ZP_Ubuntu/workspace/AI-agent/Main.py", line 30, in orchestrator
+    answer = chat(
+        model='qwen3.5:9b',
+    ...<40 lines>...
+        }
+    )
+  File "/home/ZP_Ubuntu/workspace/AI-agent/.venv/lib/python3.14/site-packages/ollama/_client.py", line 391, in chat
+    return self._request(
+           ~~~~~~~~~~~~~^
+      ChatResponse,
+      ^^^^^^^^^^^^^
+    ...<14 lines>...
+      stream=stream,
+      ^^^^^^^^^^^^^^
+    )
+    ^
+  File "/home/ZP_Ubuntu/workspace/AI-agent/.venv/lib/python3.14/site-packages/ollama/_client.py", line 203, in _request
+    return cls(**self._request_raw(*args, **kwargs).json())
+                 ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/home/ZP_Ubuntu/workspace/AI-agent/.venv/lib/python3.14/site-packages/ollama/_client.py", line 143, in _request_raw
+    r = self._client.request(*args, **kwargs)
+  File "/home/ZP_Ubuntu/workspace/AI-agent/.venv/lib/python3.14/site-packages/httpx/_client.py", line 825, in request
+    return self.send(request, auth=auth, follow_redirects=follow_redirects)
+           ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ZP_Ubuntu/workspace/AI-agent/.venv/lib/python3.14/site-packages/httpx/_client.py", line 914, in send
+    response = self._send_handling_auth(
+        request,
+    ...<2 lines>...
+        history=[],
+    )
+  File "/home/ZP_Ubuntu/workspace/AI-agent/.venv/lib/python3.14/site-packages/httpx/_client.py", line 942, in _send_handling_auth
+    response = self._send_handling_redirects(
+        request,
+        follow_redirects=follow_redirects,
+        history=history,
+    )
+  File "/home/ZP_Ubuntu/workspace/AI-agent/.venv/lib/python3.14/site-packages/httpx/_client.py", line 979, in _send_handling_redirects
+    response = self._send_single_request(request)
+  File "/home/ZP_Ubuntu/workspace/AI-agent/.venv/lib/python3.14/site-packages/httpx/_client.py", line 1014, in _send_single_request
+    response = transport.handle_request(request)
+  File "/home/ZP_Ubuntu/workspace/AI-agent/.venv/lib/python3.14/site-packages/httpx/_transports/default.py", line 250, in handle_request
+    resp = self._pool.handle_request(req)
+  File "/home/ZP_Ubuntu/workspace/AI-agent/.venv/lib/python3.14/site-packages/httpcore/_sync/connection_pool.py", line 256, in handle_request
+    raise exc from None
+  File "/home/ZP_Ubuntu/workspace/AI-agent/.venv/lib/python3.14/site-packages/httpcore/_sync/connection_pool.py", line 236, in handle_request
+    response = connection.handle_request(
+        pool_request.request
+    )
+  File "/home/ZP_Ubuntu/workspace/AI-agent/.venv/lib/python3.14/site-packages/httpcore/_sync/connection.py", line 103, in handle_request
+    return self._connection.handle_request(request)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "/home/ZP_Ubuntu/workspace/AI-agent/.venv/lib/python3.14/site-packages/httpcore/_sync/http11.py", line 136, in handle_request
+    raise exc
+  File "/home/ZP_Ubuntu/workspace/AI-agent/.venv/lib/python3.14/site-packages/httpcore/_sync/http11.py", line 106, in handle_request
+    ) = self._receive_response_headers(**kwargs)
+        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "/home/ZP_Ubuntu/workspace/AI-agent/.venv/lib/python3.14/site-packages/httpcore/_sync/http11.py", line 177, in _receive_response_headers
+    event = self._receive_event(timeout=timeout)
+  File "/home/ZP_Ubuntu/workspace/AI-agent/.venv/lib/python3.14/site-packages/httpcore/_sync/http11.py", line 217, in _receive_event
+    data = self._network_stream.read(
+        self.READ_NUM_BYTES, timeout=timeout
+    )
+  File "/home/ZP_Ubuntu/workspace/AI-agent/.venv/lib/python3.14/site-packages/httpcore/_backends/sync.py", line 128, in read
+    return self._sock.recv(max_bytes)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^
+KeyboardInterrupt
+
+(.venv) ZP_Ubuntu@DESKTOP-SC3PGC2:~/workspace/AI-agent$ 
