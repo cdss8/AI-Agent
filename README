@@ -1,26 +1,5 @@
-#Hello world
+# Simple AI-Agent SAPIENS
 
-In order to develop this AI agent, I had to connect it first with an existing LLM open source.
-You can try the global provider that gives you access to several models only with one API key, or you can connect a particular model in specific. 
-
-Cloud base LLM models are open-source but not for free. In order to connect a API key of some of those models in order to develop your agent, you will need to pay the computacional efforts.
-
-Instead, I decide to run a local model in order to this project done.
-I used https://ollama.com/ and its QWEN model [model='qwen3.5:9b'], is a local model with a free API.
-
-This link will help you to download the local model https://ollama.com/download/ througth command line. 
-They have Windows, Liux and MacOs version. 
-
-I choose [qwen3.5:9b] beacause of the characteristics of my computer. Please, consider taking a lower parametrage is your computer has less than 16GB RAM or/and doesnt have a dedicated GPU with at least 8GB. For example [qwen3.5:0.8] fits better for computers with 8GB RAM. Otherwise, you can increase the range of parametrage. If you doesnt have a dedicated GPU, consider keeping the lowest range of parametrage. Otherwise, "your CPU will be crying and asking for help".
-
-You can now run your local LLM. If you dont have a dedicated GPU, expect a very low answer from your model. 
-
-Now lets get into it.
-
-1. Install dependencies 
-    file req.txt
-
-2. Connect your local LLM with the free API as the oficial site indicates. In my case, is https://ollama.com/library/qwen3.5:9b
-
-3. After configurating your main.py or whatever you called it, run it and make sure your API is live: http://localhost:11434/. you can also print [print('your-local-ai-is-running')] and see a message in the terminal.
-
+1. Base on https://ollama.com/ model= _'qwen3.5:9b'_
+2. Free API connection and Local LLM. https://ollama.com/library/qwen3.5:9b
+3. If your about to donwload any local LLM, make sure to have a proper computation https://ollama.com/download/
